@@ -46,6 +46,10 @@
     var t=e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')return;
     if(e.key==='Escape'&&idx&&idx.classList.contains('on')){open(false);return}
     if($('.lb.on'))return;
+    /* slides taller than the screen: let the arrow keys scroll through them before moving on */
+    var r=slides[cur].getBoundingClientRect(),tall=r.height>innerHeight*1.05;
+    if(tall&&(e.key==='ArrowDown'||e.key==='PageDown')&&r.bottom>innerHeight+80)return;
+    if(tall&&(e.key==='ArrowUp'||e.key==='PageUp')&&r.top<-8)return;
     if(e.key==='ArrowRight'||e.key==='ArrowDown'||e.key==='PageDown'){e.preventDefault();go(cur+1)}
     else if(e.key==='ArrowLeft'||e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault();go(cur-1)}
     else if(e.key==='Home'){e.preventDefault();go(0)}

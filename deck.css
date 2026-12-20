@@ -92,6 +92,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .lt .stats span{color:#666}
 
 /* 01 cover */
+.cover{padding-bottom:3.125rem}
 .cover .wrap{display:grid;grid-template-columns:1fr auto;gap:4vw;align-items:center}
 .cover h1{font:800 clamp(3.25rem,8.4vw,16rem)/.9 var(--f);letter-spacing:-.04em;text-transform:uppercase}
 .cover .sub{margin-top:1.6rem;font-size:clamp(1.0625rem,1.45vw,2rem);color:#a9a9a9;max-width:38rem}
@@ -286,6 +287,51 @@ footer{background:var(--dk);border-top:1px solid #1f1f1f;padding:1.375rem 0 5.25
 footer a{color:var(--ac)}
 footer .wrap{display:flex;justify-content:space-between;gap:0.625rem;flex-wrap:wrap}
 
+/* inner pages */
+.bw img{filter:grayscale(1)}
+.zoom{cursor:zoom-in}
+.cover .sub b{color:#fff;font-weight:600}
+.cover.long h1{font-size:clamp(2.75rem,6.4vw,12rem);line-height:.95}
+.feature{height:100%}
+.story .photo.zoom img{filter:none}
+.lt .rc{background:#fff;border-color:#e2e2df}
+.lt a.rc:hover{border-color:var(--dk)}
+.lt .rc p{color:#666}.lt .rc .k{color:var(--ac2)}
+.mos{display:grid;gap:0.625rem}
+.mos figure{border-radius:0.75rem;overflow:hidden;background:#222}
+.mos img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .5s,transform .5s}
+.mos figure:hover img{filter:none;transform:scale(1.03)}
+.mos.m3{grid-template-columns:1fr 1fr}
+.mos.m3 figure{aspect-ratio:3/2}
+.mos.m3 figure:first-child{grid-column:span 2;aspect-ratio:2.2/1}
+.mos.m5{grid-template-columns:repeat(6,1fr)}
+.mos.m5 figure{grid-column:span 2;aspect-ratio:4/3}
+.mos.m5 figure:nth-child(-n+2){grid-column:span 3}
+.mos.m1 figure{aspect-ratio:3/2}
+.mos.m1.wide figure{aspect-ratio:851/330}
+.mos.m1.wide img{object-position:top}
+.read .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:3.5rem;align-items:start}
+.read .t{font-size:clamp(3.25rem,9vw,16rem);white-space:nowrap}
+#so-far .t{font-size:clamp(3.25rem,6.6vw,12rem)}
+/* touch screens cannot hover, so show the full gallery in colour there */
+@media(hover:none){#gallery .pgrid img{filter:none}}
+.prose>p{font-size:clamp(1.0625rem,1.25vw,2rem);line-height:1.65;max-width:48rem;color:#444}
+.dk .prose>p{color:#b4b4b4}
+.prose>p+p{margin-top:1.375rem}
+.prose>p:first-child{font-size:clamp(1.1875rem,1.55vw,2.4rem);line-height:1.5;color:var(--dk);font-weight:500}
+.dk .prose>p:first-child{color:#fff}
+.prose a:not(.share a){color:var(--ac2);font-weight:600}
+.stats.two{grid-template-columns:1fr 1fr;max-width:26rem}
+.checks.when li,.checks.when li:last-child{display:block;background:var(--dk2);border-color:#252528;min-height:12rem}
+.checks.when li:last-child{background:#fff;border-color:#fff}
+.checks.when h3{font-size:clamp(1.5rem,2.2vw,3.5rem);margin:0 0 0.75rem;color:var(--ac)}
+.checks.when p{font-size:0.9375rem}
+.checks.when li:last-child p{color:#444}
+.share{display:flex;align-items:center;gap:0.5rem;margin-top:2rem;font:800 0.7188rem var(--f);letter-spacing:.14em;text-transform:uppercase;color:#888}
+.share a{width:2.5rem;height:2.5rem;border-radius:50%;display:grid;place-items:center;background:var(--dk3);color:#fff;transition:background .2s}
+.share a:hover{background:var(--ac)}
+.share svg{width:1rem;height:1rem;fill:currentColor}
+
 /* lightbox / reveal / loader */
 .lb{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.94);display:none;place-items:center;padding:1.875rem}
 .lb.on{display:grid}
@@ -315,7 +361,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:0.625rem;flex-wrap:w
   html{scroll-snap-type:none}
   .slide{min-height:auto;padding:calc(var(--bar) + 3.125rem) 0 5rem}
   .cover{min-height:100svh}
-  .cover .wrap,.about .wrap,.case .wrap,.story .wrap,.contact .wrap,.give,.duo,.events,.split{grid-template-columns:1fr}
+  .cover .wrap,.about .wrap,.case .wrap,.story .wrap,.contact .wrap,.read .wrap,.give,.duo,.events,.split{grid-template-columns:1fr}
+  .read .wrap{gap:2rem}
   .split{gap:1.25rem}.feat.f4{grid-template-columns:1fr 1fr}
   .case.flip .wrap>:first-child{order:0}
   .cover .photo{justify-self:start;height:auto;width:min(100%,26.25rem)}
@@ -345,6 +392,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:0.625rem;flex-wrap:w
   .cform input,.cform select,.cform textarea{font-size:1rem}
   .give li{flex-direction:column;gap:2px}
   .idx ol{grid-template-columns:1fr}
+  .cover.long h1{font-size:clamp(2.5rem,12vw,3.5rem)}
+  .checks.when li{min-height:0}
   .ctrl .fs{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}

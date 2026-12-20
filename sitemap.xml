@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://risathw.github.io/risathw-portfolio/</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -11,25 +11,14 @@
       <image:caption>Risath Athsara Wijethunga, co-founder of Fortechz</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://risathw.github.io/risathw-portfolio/assets/images/photo-hero.png</image:loc>
-      <image:title>Risath Athsara Wijethunga</image:title>
-      <image:caption>Risath Athsara Wijethunga</image:caption>
+      <image:loc>https://risathw.github.io/risathw-portfolio/assets/images/deck-cover.jpg</image:loc>
+      <image:title>Risath Athsara Wijethunga in a black suit, sitting on a stool</image:title>
+      <image:caption>Risath Athsara Wijethunga in a black suit, sitting on a stool</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://risathw.github.io/risathw-portfolio/assets/images/sunset-gray.jpg</image:loc>
-      <image:title>Risath looking out at the sea at sunset</image:title>
-      <image:caption>Risath looking out at the sea at sunset</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://risathw.github.io/risathw-portfolio/assets/screenshots/fortechz.jpg</image:loc>
-      <image:title>Project screenshot</image:title>
-      <image:caption>Project screenshot</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://risathw.github.io/risathw-portfolio/assets/screenshots/sakura.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://risathw.github.io/risathw-portfolio/assets/screenshots/artifex.jpg</image:loc>
+      <image:loc>https://risathw.github.io/risathw-portfolio/assets/images/deck-about.jpg</image:loc>
+      <image:title>Risath with his arms crossed, in a black suit</image:title>
+      <image:caption>Risath with his arms crossed, in a black suit</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://risathw.github.io/risathw-portfolio/assets/work/kuweni.jpg</image:loc>
@@ -37,14 +26,19 @@
       <image:caption>Kuweni The Musical</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://risathw.github.io/risathw-portfolio/assets/work/lewis-hamilton.jpg</image:loc>
-      <image:title>Lewis Hamilton · Ferrari</image:title>
-      <image:caption>Lewis Hamilton · Ferrari</image:caption>
+      <image:loc>https://risathw.github.io/risathw-portfolio/assets/photography/behind-the-lens.jpg</image:loc>
+      <image:title>Risath behind his Sony camera</image:title>
+      <image:caption>Risath behind his Sony camera</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://risathw.github.io/risathw-portfolio/assets/work/saventra-stay.jpg</image:loc>
       <image:title>Saventra Villas · Stay With Us</image:title>
       <image:caption>Saventra Villas · Stay With Us</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://risathw.github.io/risathw-portfolio/assets/work/lewis-hamilton.jpg</image:loc>
+      <image:title>Lewis Hamilton · Ferrari</image:title>
+      <image:caption>Lewis Hamilton · Ferrari</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://risathw.github.io/risathw-portfolio/assets/work/travel-destination-banner.jpg</image:loc>
@@ -136,18 +130,31 @@
       <image:title>Framing the lake</image:title>
       <image:caption>Framing the lake</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://risathw.github.io/risathw-portfolio/assets/images/sunset-gray.jpg</image:loc>
+      <image:title>Risath looking out at the sea at sunset</image:title>
+      <image:caption>Risath looking out at the sea at sunset</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://risathw.github.io/risathw-portfolio/blog.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://risathw.github.io/risathw-portfolio/social.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/blood-donation-scouts.jpg</image:loc>
+      <image:title>A group of Rahula College scouts in uniform posing together</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/health-camp-pupils.jpg</image:loc>
+      <image:title>Primary school pupils seated and listening at the health camp</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/health-camp-speaker.jpg</image:loc>
       <image:title>A speaker addressing the children at the health camp</image:title>
@@ -157,16 +164,12 @@
       <image:title>A scout at work during the health camp</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/health-camp-pupils.jpg</image:loc>
-      <image:title>Primary school pupils seated and listening at the health camp</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/blood-donation-scouts.jpg</image:loc>
-      <image:title>A group of Rahula College scouts in uniform posing together</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/blood-tubes.jpg</image:loc>
       <image:title>Blood sample tubes with red caps in a tray at the blood donation camp</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/blood-hall.jpg</image:loc>
+      <image:title>The donation hall with rows of tables and green covers</image:title>
     </image:image>
     <image:image>
       <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/blood-vials.jpg</image:loc>
@@ -181,10 +184,6 @@
       <image:title>Medical instruments and supplies on a tray</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/blood-hall.jpg</image:loc>
-      <image:title>The donation hall with rows of tables and green covers</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://risathw.github.io/risathw-portfolio/assets/social/waren-heen-sare-concert.jpg</image:loc>
       <image:title>The Waren Heen Sare team on stage with the Leo Club of Rahula College banner</image:title>
     </image:image>
@@ -195,7 +194,7 @@
   </url>
   <url>
     <loc>https://risathw.github.io/risathw-portfolio/photography.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>

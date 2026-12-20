@@ -7,7 +7,7 @@
 <meta name="description" content="Why I chose cyber security at Curtin, what I do now, how I taught myself design and photography, how I built Fortechz with three friends, and the timeline so far.">
 <meta name="author" content="Risath Athsara Wijethunga">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#030912">
+<meta name="theme-color" content="#0e0e0e">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
@@ -33,7 +33,7 @@
  "headline": "Why, What, How, When, Who, So far…",
  "description": "Why I chose cyber security at Curtin, what I do now, how I taught myself design and photography, how I built Fortechz with three friends, and the timeline so far.",
  "datePublished": "2026-10-08",
- "dateModified": "2026-10-24",
+ "dateModified": "2026-12-20",
  "image": "https://risathw.github.io/risathw-portfolio/assets/images/sunset-gray.jpg",
  "mainEntityOfPage": "https://risathw.github.io/risathw-portfolio/blog.html",
  "inLanguage": "en",
@@ -51,78 +51,113 @@
 <!-- seo:end -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="main.css?v=10">
-<style>.loader{display:none}.ld .loader{display:grid;position:fixed;inset:0;z-index:999;background:#030912;place-items:center;align-content:center;gap:22px}.loader img{height:54px;width:auto}.loader .bar{width:200px;height:2px;background:#13294a}.loader .bar i{display:block;height:100%;width:0;background:#0c7eff}.loader span{font:600 12px sans-serif;color:#58779c}.ld body{overflow:hidden}</style>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="deck.css?v=9">
+<style>.loader{display:none}.ld .loader{display:grid;position:fixed;inset:0;z-index:999;background:#0e0e0e;place-items:center;align-content:center;gap:22px}.loader img{height:46px;width:auto}.loader .bar{width:200px;height:2px;background:#2a2a2a}.loader .bar i{display:block;height:100%;width:0;background:#3d8bff}.loader span{font:700 11px sans-serif;color:#666}.ld body{overflow:hidden}</style>
 <script>try{if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("ld")}catch(e){}setTimeout(function(){document.documentElement.classList.remove("ld");var l=document.getElementById("loader");if(l)l.style.display="none"},5000);</script>
 </head>
-<body class="pg">
+<body>
 <div class="loader" id="loader" aria-hidden="true"><img src="assets/brand/logo-mark-blue.png" alt=""><div class="bar"><i></i></div><span id="pct">0</span></div>
-<a class="skip" href="#post">Skip to content</a>
+<a class="skip" href="#why">Skip to content</a>
+
 <header class="nav"><div class="wrap">
- <a href="index.html" class="logo" aria-label="Home"><img src="assets/brand/logo-mark-blue.png" alt="R.W"></a>
- <nav class="menu" id="menu" aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#services">Services</a><a href="index.html#about">About me</a><a href="index.html#portfolio">Portfolio</a><a href="index.html#contact">Contact me</a><a href="photography.html">Photography</a><a href="social.html">Social</a><a href="blog.html" class="on">My story</a></nav>
- <a class="btn" href="index.html#contact">Hire Me</a>
- <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+ <a href="index.html" class="brand" aria-label="Risath Athsara Wijethunga, home"><img src="assets/brand/logo-mark-blue.png" alt="">Risath W. <span class="tag">MY STORY</span></a>
+ <span class="sp"></span>
+ <button class="pillbtn" data-index aria-controls="idx"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Index</button>
+ <a class="pillbtn w hire" href="index.html#contact">Hire me</a>
 </div></header>
-<main id="post"><div class="wrap pg-head"><a class="back" href="index.html">← Back to portfolio</a>
 
-  <ul class="tags" aria-label="Topics">
-    <li>story</li><li>cyber security</li><li>Fortechz</li><li>Curtin University</li><li>school</li><li>scouting</li><li>photography</li>
-  </ul></div><div class="art"><article>
-    <h1>Why, What, How, When, Who, So far…</h1>
-    <p class="date"><time datetime="2026-10-08">2026-10-08</time></p>
+<div class="idx" id="idx" aria-hidden="true" role="dialog" aria-label="Slide index">
+ <button class="x" aria-label="Close index">&#10005;</button>
+ <div class="wrap"><h2>Index · jump to any slide</h2><ol id="idx-list"></ol>
+  <p class="src" style="margin-top:34px">More pages: <a class="go" href="index.html">Portfolio</a> &nbsp; <a class="go" href="photography.html">Photography</a> &nbsp; <a class="go" href="social.html">Social projects</a></p></div>
+</div>
 
-    <figure class="feature">
-      <img src="assets/images/sunset-gray.jpg" alt="Risath Athsara Wijethunga looking out at the sea at sunset, seen from behind" width="1400" height="1866">
-    </figure>
+<nav class="ctrl" aria-label="Slides">
+ <button id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+ <span class="cnt" id="cnt" aria-live="polite"><b>01</b> / 08</span>
+ <button id="next" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+ <span class="sep fs"></span>
+ <button id="fs" class="fs" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</nav>
+<div class="prog" id="prog" aria-hidden="true"></div>
 
-    <div class="prose">
-      <p class="lede">Why I chose this path, what I do now, and the people I'm building it with</p>
+<main>
+<section id="top" class="slide dk cover long" data-title="Why, What, How, When, Who, So far…"><div class="wrap">
+ <div>
+  <p class="kick">My story · <time datetime="2026-10-08">8 October 2026</time></p>
+  <h1>Why, What, How, When, Who, So far…</h1>
+  <p class="sub">Why I chose this path, what I do now, and the people I'm building it with.</p>
+  <div class="links"><a class="btn" href="#why">Read the story ↓</a><a class="btn line" href="index.html">← Back to portfolio</a></div>
+ </div>
+ <div class="photo" style="aspect-ratio:4/5"><figure class="feature"><img src="assets/images/sunset-gray.jpg" alt="Risath Athsara Wijethunga looking out at the sea at sunset, seen from behind" width="1400" height="1866" fetchpriority="high"></figure></div>
+</div></section>
 
-      <h2>Why</h2>
-      <p>I went to Rahula College in Matara from Grade 1 all the way through my O/Levels. It's the only school I ever knew. I sat the scholarship exam and scored 162, and I sat my O/Levels in 2024.</p>
-      <p>After my O/Levels, one night, I made a decision: I wanted to do a foundation program. At that time the local universities had been locked down because of COVID, and students were being left about a year and a half behind. I didn't want to lose that time, so I started searching for universities where I could study, and I found Curtin.</p>
+<section id="why" class="slide lt read" data-title="Why"><div class="wrap">
+ <div class="rv"><p class="kick">Rahula College · Matara</p><h2 class="t"><u>Why</u></h2></div>
+ <div class="prose rv">
+   <p>I went to Rahula College in Matara from Grade 1 all the way through my O/Levels. It's the only school I ever knew. I sat the scholarship exam and scored 162, and I sat my O/Levels in 2024.</p>
+   <p>After my O/Levels, one night, I made a decision: I wanted to do a foundation program. At that time the local universities had been locked down because of COVID, and students were being left about a year and a half behind. I didn't want to lose that time, so I started searching for universities where I could study, and I found Curtin.</p>
+ </div>
+</div></section>
 
-      <h2>What</h2>
-      <p>To apply to Curtin, I first had to complete a foundation program at SCU (SLIIT City Uni). Halfway through it, my O/Level results came out: 7 A's and 3 B's.</p>
-      <p>In my first year at Curtin I chose Cyber Security as my major. Since then I've studied cloud computing on AWS, database engineering and Unix, and I'm now in my second year, at the end of the first semester. Cyber security is the thread through all of it: how systems are built, how they break, and how to protect them.</p>
+<section id="what" class="slide dk read" data-title="What"><div class="wrap">
+ <div class="rv"><p class="kick">Curtin University · Cyber security</p><h2 class="t"><u>What</u></h2>
+  <div class="stats two"><div><b>7 A's</b><span>and 3 B's at O/Levels</span></div><div><b>2nd</b><span>year at Curtin</span></div></div></div>
+ <div class="prose rv">
+   <p>To apply to Curtin, I first had to complete a foundation program at SCU (SLIIT City Uni). Halfway through it, my O/Level results came out: 7 A's and 3 B's.</p>
+   <p>In my first year at Curtin I chose Cyber Security as my major. Since then I've studied cloud computing on AWS, database engineering and Unix, and I'm now in my second year, at the end of the first semester. Cyber security is the thread through all of it: how systems are built, how they break, and how to protect them.</p>
+ </div>
+</div></section>
 
-      <h2>How</h2>
-      <p>I started designing in Grade 9. Nobody gave me a course. If I liked something, I searched for it anywhere I could and taught myself. Photography went the same way. It's a hobby, and I shoot with a Sony A7 III.</p>
-      <p>That habit of learning by doing is how <a href="https://fortechz.com/" target="_blank" rel="noopener">Fortechz</a> was built. It's a company I built together with three friends: Luthmin, Kethnula and Navindu. What I'm studying shows up in what we ship. The POS system I built at Fortechz, for example, stores passwords as salted hashes, enforces roles on the server and keeps a tamper-evident audit trail, because security shouldn't be something you add at the end.</p>
+<section id="how" class="slide lt read" data-title="How"><div class="wrap">
+ <div class="rv"><p class="kick">Learning by doing</p><h2 class="t"><u>How</u></h2></div>
+ <div class="prose rv">
+   <p>I started designing in Grade 9. Nobody gave me a course. If I liked something, I searched for it anywhere I could and taught myself. Photography went the same way. It's a hobby, and I shoot with a Sony A7 III.</p>
+   <p>That habit of learning by doing is how <a href="https://fortechz.com/" target="_blank" rel="noopener">Fortechz</a> was built. It's a company I built together with three friends: Luthmin, Kethnula and Navindu. What I'm studying shows up in what we ship. The POS system I built at Fortechz, for example, stores passwords as salted hashes, enforces roles on the server and keeps a tamper-evident audit trail, because security shouldn't be something you add at the end.</p>
+ </div>
+</div></section>
 
-      <h2>When</h2>
-      <ul class="timeline">
-        <li><b>2024</b> Sat my O/Levels at Rahula College, then started the foundation program at SCU and began at Curtin.</li>
-        <li><b>Jan 2025</b> Started freelancing as a graphic designer at ArtifeX Designs.</li>
-        <li><b>Jun 2025</b> Received the President's Scout Award.</li>
-        <li><b>Jul 2026</b> Became a co-founder of Fortechz.</li>
-      </ul>
+<section id="when" class="slide dk" data-title="When"><div class="wrap">
+ <p class="kick rv">The timeline</p>
+ <h2 class="t rv"><u>When</u></h2>
+ <ul class="checks when"><li class="rv"><h3>2024</h3><p>Sat my O/Levels at Rahula College, then started the foundation program at SCU and began at Curtin.</p></li><li class="rv"><h3>Jan 2025</h3><p>Started freelancing as a graphic designer at ArtifeX Designs.</p></li><li class="rv"><h3>Jun 2025</h3><p>Received the President's Scout Award.</p></li><li class="rv"><h3>Jul 2026</h3><p>Became a co-founder of Fortechz.</p></li></ul>
+</div></section>
 
-      <h2>Who</h2>
-      <p>I'm building Fortechz with Luthmin, Kethnula and Navindu, three friends who are now my co-founders.</p>
-      <p>Before that, school gave me swimming and scouting. Scouting is where I earned the President's Scout Award, the highest achievement a scout can reach in Sri Lanka, and where I took part in the 19th National Jamboree in India, the grand finale of its Diamond Jubilee.</p>
+<section id="who" class="slide lt read" data-title="Who"><div class="wrap">
+ <div class="rv"><p class="kick">Friends, now co-founders</p><h2 class="t"><u>Who</u></h2></div>
+ <div class="prose rv">
+   <p>I'm building Fortechz with Luthmin, Kethnula and Navindu, three friends who are now my co-founders.</p>
+   <p>Before that, school gave me swimming and scouting. Scouting is where I earned the President's Scout Award, the highest achievement a scout can reach in Sri Lanka, and where I took part in the 19th National Jamboree in India, the grand finale of its Diamond Jubilee.</p>
+ </div>
+</div></section>
 
-      <h2>So far…</h2>
-      <p>School in Matara, a foundation at SCU, Cyber Security at Curtin, a company with three friends, and a camera and a design habit that started in Grade 9. It isn't finished, and I'm okay with that. A line from the field I'm studying says it better than I can:</p>
-
-      <blockquote>
-        <p>Security is a process, not a product.</p>
-        <cite>— Bruce Schneier, <i>Secrets and Lies: Digital Security in a Networked World</i> (2000)</cite>
-      </blockquote>
-
-      <p class="divider" aria-hidden="true">* * *</p>
-    </div>
-
-    <div class="share" aria-label="Share this post">
+<section id="so-far" class="slide dk read" data-title="So far…"><div class="wrap">
+ <div class="rv"><p class="kick">It isn't finished</p><h2 class="t"><u>So far…</u></h2></div>
+ <div class="prose rv">
+   <p>School in Matara, a foundation at SCU, Cyber Security at Curtin, a company with three friends, and a camera and a design habit that started in Grade 9. It isn't finished, and I'm okay with that. A line from the field I'm studying says it better than I can:</p>
+   <blockquote class="quote">Security is a process, not a product.<cite>— Bruce Schneier, <i>Secrets and Lies: Digital Security in a Networked World</i> (2000)</cite></blockquote>
+   <div class="share" aria-label="Share this post">
       <span>Share</span>
       <a id="share-x" href="#" target="_blank" rel="noopener" aria-label="Share on X"><svg viewBox="0 0 24 24"><path d="M18.2 2.5h3.3l-7.2 8.2 8.5 10.8h-6.7l-5.2-6.8-6 6.8H1.6l7.7-8.8L1.2 2.5H8l4.7 6.2 5.5-6.2zm-1.2 17h1.8L7.1 4.4H5.2L17 19.5z"/></svg></a>
       <a id="share-in" href="#" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.700V21h-4z"/></svg></a>
     </div>
-  </article></div></main>
+ </div>
+</div></section>
+
+<section id="more" class="slide lt" data-title="Keep looking"><div class="wrap">
+ <h2 class="t rv">Keep <u>looking.</u></h2>
+ <p class="lede rv">There is more to see, or tell me about your project.</p>
+ <div class="cards">
+  <a class="rc rv" href="index.html"><span class="th"><img alt="" src="assets/images/deck-cover.jpg" loading="lazy" style="object-position:50% 12%"></span><div><span class="k">The deck</span><h3>Portfolio</h3><p>Fortechz, websites, design and everything else I do.</p><span class="go">Open the deck →</span></div></a>
+  <a class="rc rv" href="photography.html"><span class="th"><img alt="" src="assets/photography/dsc03840.jpg" loading="lazy" style="object-position:50% 50%"></span><div><span class="k">Photographer</span><h3>Photography</h3><p>Wildlife, city nights and quiet streets on a Sony A7 III.</p><span class="go">See the photos →</span></div></a>
+  <a class="rc rv" href="social.html"><span class="th"><img alt="" src="assets/social/health-camp-scout.jpg" loading="lazy" style="object-position:50% 30%"></span><div><span class="k">Giving back</span><h3>Social projects</h3><p>A health camp, a blood donation camp, a concert and a jamboree.</p><span class="go">See the projects →</span></div></a>
+ </div>
+ <div class="links rv"><a class="btn" href="index.html#contact">Hire me →</a></div>
+</div></section>
+</main>
 <footer><div class="wrap"><span id="license">&copy; 2026 Risath Athsara Wijethunga. All rights reserved. To license an image, <a href="index.html#contact">contact me</a>.</span><span>Matara, Sri Lanka</span></div></footer>
 <div class="lb" id="lb" aria-hidden="true"><img alt=""><button aria-label="Close">&#10005;</button></div>
-<script src="main.js?v=4"></script>
-</body>
-</html>
+<script src="main.js?v=5"></script>
+<script src="deck.js?v=2"></script>
+</body></html>
